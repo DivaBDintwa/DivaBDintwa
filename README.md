@@ -1,4 +1,4 @@
-### 🧠 Cybersecurity Philosophy
+
 
 I see cybersecurity as digital immunology — the art of understanding how systems defend, adapt, and recover.  
 My goal is to build defenses that empower rather than restrict, guided by curiosity, ethics, and resilience.  
