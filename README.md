@@ -1,4 +1,9 @@
-## Hi there 👋
+### 🧠 Cybersecurity Philosophy
+
+I see cybersecurity as digital immunology — the art of understanding how systems defend, adapt, and recover.  
+My goal is to build defenses that empower rather than restrict, guided by curiosity, ethics, and resilience.  
+Security isn’t about paranoia; it’s about cultivating awareness and responsibility in an interconnected world.
+
 
 <!--
 **DivaBDintwa/DivaBDintwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
